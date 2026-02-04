@@ -1,0 +1,613 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABmobiles.com - Premium Mobile Phones in Pakistan</title>
+    <style>
+        /* CSS Variables for Easy Customization */
+        :root {
+            --primary-color: #1a73e8; /* Google Blue - Modern & Trustworthy */
+            --secondary-color: #6c757d; /* Muted Grey */
+            --accent-color: #34a853; /* Google Green - Positive & Vibrant */
+            --dark-text: #202124;
+            --light-text: #ffffff;
+            --light-bg: #f5f5f5;
+            --white-bg: #ffffff;
+            --gradient-color1: #e0f7fa; /* Light Sky Blue */
+            --gradient-color2: #e8f5e9; /* Light Mint Green */
+            --gradient-color3: #fff3e0; /* Light Orange */
+        }
+
+        /* General Body Styling & Interactive Background (Animated Gradient) */
+        <body> {   <img src="image/logo.png"
+
+ alt="Logo">
+<image src="images/phone1.jpg"
+alt="Phone 1">        }      
+
+            font-family: 'Roboto', sans-serif; /* Using a modern font */
+            margin: 0;
+            padding: 0;
+            color: var(--dark-text);
+            line-height: 1.7;
+            background: linear-gradient(135deg, var(--gradient-color1), var(--gradient-color2), var(--gradient-color3));
+            background-size: 400% 400%; /* Allows for animation */
+            background-attachment: fixed;
+            animation: gradientAnimation 15s ease infinite; /* Smooth, slow animation */
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* Keyframe for background gradient animation */
+        @keyframes gradientAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Hero Section */
+      .hero-section {
+            background: url('https://picsum.photos/1920/600?grayscale&random=1') no-repeat center center/cover; /* Grayscale image for professional look */
+            height: 550px; /* Increased height for impact */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 8px solid var(--accent-color); /* Stronger separator */
+        }
+      .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.7); /* Darker overlay for strong contrast */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+            animation: fadeIn 1.8s ease-out forwards; /* Slower fade-in for hero text */
+        }
+      .hero-overlay h1 {
+            font-size: 4.8em; /* Even larger hero title */
+            margin-bottom: 0.1em;
+            color: var(--light-text);
+            letter-spacing: 3px;
+            text-shadow: 4px 4px 8px rgba(0,0,0,0.8);
+        }
+      .hero-overlay p {
+            font-size: 2em; /* Larger hero subtitle */
+            color: rgba(255, 255, 255, 0.98);
+            max-width: 900px;
+            margin-bottom: 2.5em;
+            font-weight: 300; /* Lighter font weight */
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--primary-color);
+            padding: 1em 0; /* Slightly more padding */
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Enhanced shadow */
+        }
+        nav a {
+            color: var(--light-text);
+            text-decoration: none;
+            padding: 1em 2em; /* More padding */
+            display: inline-block;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            font-weight: 500;
+            font-size: 1.15em;
+        }
+        nav a:hover {
+            background-color: #0d47a1; /* Darker blue on hover */
+            transform: translateY(-3px); /* More pronounced lift */
+        }
+
+        /* Containers for content sections */
+      .container {
+            width: 90%;
+            max-width: 1280px; /* Wider max width */
+            margin: 4.5em auto; /* More vertical spacing */
+            background-color: var(--white-bg);
+            padding: 4em; /* More internal padding */
+            box-shadow: 0 12px 25px rgba(0,0,0,0.2); /* Stronger shadow for depth */
+            border-radius: 18px; /* More rounded corners */
+            position: relative;
+        }
+
+        h1, h2, h3 {
+            color: var(--primary-color);
+            margin-bottom: 1em;
+            text-align: center;
+            position: relative;
+            padding-bottom: 0.8em; /* More padding for underline effect */
+            font-weight: 500; /* Lighter heading font weight */
+        }
+        h2::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 90px;
+            height: 5px; /* Thicker underline */
+            background-color: var(--accent-color);
+            border-radius: 3px;
+        }
+
+        /* Product Grid */
+      .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px; /* Increased gap */
+            margin-top: 3em;
+        }
+      .product-card {
+            border: 1px solid #e0e0e0; /* Lighter border */
+            padding: 2em;
+            text-align: center;
+            border-radius: 15px;
+            background-color: var(--white-bg);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12); /* Stronger card shadow */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+      .product-card:hover {
+            transform: translateY(-12px); /* Even more pronounced lift */
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3); /* Even stronger hover shadow */
+        }
+      .product-card img {
+            max-width: 100%;
+            height: 250px; /* Increased image height */
+            object-fit: contain;
+            border-radius: 10px;
+            margin-bottom: 1.8em;
+            border: 1px solid #cfd8dc;
+            padding: 10px; /* More padding around image */
+            background-color: var(--white-bg);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+      .product-card h3 {
+            margin-top: 0.8em;
+            margin-bottom: 1.2em;
+            color: var(--dark-text);
+            font-size: 1.6em;
+        }
+      .product-card p {
+            font-size: 1.05em;
+            color: #424242;
+            flex-grow: 1;
+        }
+      .product-card ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin: 1.5em 0 2em;
+            color: #424242;
+        }
+      .product-card ul li {
+            margin-bottom: 0.8em;
+            position: relative;
+            padding-left: 30px; /* More space for custom bullet */
+            font-size: 1em;
+        }
+      .product-card ul li::before {
+            content: "✔";
+            color: var(--accent-color);
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+      .price {
+            font-size: 1.8em; /* Larger price font */
+            font-weight: bold;
+            color: var(--accent-color);
+            margin-top: 2em;
+            display: block;
+            margin-bottom: 1.5em;
+        }
+      .button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1.2em 2.5em; /* Larger buttons */
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+            font-size: 1.1em;
+        }
+      .button:hover {
+            background-color: #0d47a1;
+            transform: translateY(-4px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+
+        /* Customer Service Section specific styling */
+      .customer-service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 3em;
+            text-align: left;
+        }
+      .service-item {
+            background-color: var(--light-bg);
+            padding: 2.5em;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 7px solid var(--accent-color); /* Stronger highlight border */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+      .service-item:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+      .service-item h4 {
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 1.2em;
+            font-size: 1.4em;
+        }
+      .service-item p {
+            font-size: 1.05em;
+            line-height: 1.7;
+            color: #424242;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 4em 0;
+            background: linear-gradient(90deg, #212121, #424242); /* Darker gradient for footer */
+            color: var(--light-text);
+            margin-top: 6em;
+            box-shadow: 0 -6px 20px rgba(0,0,0,0.35);
+            border-top: 8px solid var(--accent-color);
+        }
+        footer p {
+            margin-bottom: 0.8em;
+            font-size: 1.05em;
+            font-weight: 300;
+        }
+        footer a {
+            color: var(--light-text);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        footer a:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
+        /* Keyframe Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 992px) {
+          .hero-overlay h1 {
+                font-size: 4em;
+            }
+          .hero-overlay p {
+                font-size: 1.7em;
+            }
+            nav a {
+                padding: 0.8em 1.5em;
+                font-size: 1.1em;
+            }
+          .container {
+                width: 92%;
+                padding: 3em;
+            }
+        }
+        @media (max-width: 768px) {
+          .hero-overlay h1 {
+                font-size: 3em;
+            }
+          .hero-overlay p {
+                font-size: 1.4em;
+            }
+            nav {
+                padding: 0.5em 0;
+            }
+            nav a {
+                padding: 0.6em 1em;
+                font-size: 1em;
+            }
+          .container {
+                width: 95%;
+                padding: 2.5em 1.5em;
+            }
+            h2 {
+                font-size: 1.8em;
+            }
+            h2::after {
+                width: 70px;
+                height: 4px;
+            }
+          .product-grid,.customer-service-grid {
+                grid-template-columns: 1fr; /* Stack columns on small screens */
+            }
+          .product-card img {
+                height: 200px;
+            }
+        }
+        @media (max-width: 576px) {
+          .hero-overlay h1 {
+                font-size: 2.5em;
+            }
+          .hero-overlay p {
+                font-size: 1.2em;
+                margin-bottom: 1.5em;
+            }
+          .button {
+                padding: 0.8em 1.5em;
+                font-size: 1em;
+            }
+            nav a {
+                font-size: 0.9em;
+                padding: 0.5em 0.8em;
+            }
+          .container {
+                padding: 2em 1em;
+            }
+          .product-card,.service-item {
+                padding: 1.5em;
+            }
+          .product-card h3 {
+                font-size: 1.4em;
+            }
+          .price {
+                font-size: 1.5em;
+            }
+            footer p {
+                font-size: 0.9em;
+            }
+        }
+    </style>
+    <!-- Google Fonts for 'Roboto' -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="hero-overlay">
+            <h1 id="hero-title">ABmobiles.com</h1>
+            <p>Your Ultimate Source for Premium Mobile Phones in Pakistan. AHAB's promise of Quality & Value!</p>
+            <a href="#products" class="button">Discover Our Collection</a>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Mobiles</a>
+        <a href="#brands">Brands</a>
+        <a href="#services">Customer Care</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">About Us</a>
+    </nav>
+
+    <div class="container" id="home">
+        <h2>Welcome to ABmobiles.com, AHAB!</h2>
+        <p>Your ultimate destination for the latest and greatest mobile phones in Pakistan. At ABmobiles, we bring you a vast selection of smartphones from all leading brands, coupled with competitive prices in PKR, outstanding customer service, and a seamless shopping experience.</p>
+        <p>Whether you're looking for cutting-edge flagships, reliable mid-range devices, or budget-friendly options, we've got you covered. Explore our collection and find your perfect mobile companion today!</p>
+    </div>
+
+    <div class="container" id="brands">
+        <h2>Our Featured Mobile Brands</h2>
+        <p>We proudly offer devices from the world's most renowned mobile innovators, ensuring you get access to the best technology available:</p>
+        <ul>
+            <li>Apple (iPhone)</li>
+            <li>Samsung (Galaxy Series)</li>
+            <li>Xiaomi (Mi, Redmi, Poco)</li>
+            <li>Vivo</li>
+            <li>OPPO</li>
+            <li>Realme</li>
+            <li>Google (Pixel)</li>
+            <li>OnePlus</li>
+            <li>Honor</li>
+            <li>Motorola</li>
+            <li>Nothing</li>
+            <li>Infinix</li>
+            <li>Tecno</li>
+            <li>And many more, ensuring every preference and budget is met!</li>
+        </ul>
+    </div>
+
+    <div class="container" id="products">
+        <h2>Our Handpicked Mobile Phone Collection</h2>
+        <div class="product-grid">
+            <!-- Example Product 1: Apple iPhone (Placeholder) -->
+            <div class="product-card">
+                <img src="https://placeimg.com/300/250/tech/grayscale?v=1" alt="Apple iPhone 16 Pro Max">
+                <h3>Apple iPhone 16 Pro Max</h3>
+                <p>Experience the pinnacle of mobile technology with stunning camera, powerful performance, and sleek design.</p>
+                <ul>
+                    <li>**RAM:** 8GB</li>
+                    <li>**ROM:** 256GB / 512GB / 1TB</li>
+                    <li>**Chip:** A18 Bionic Pro</li>
+                    <li>**Display:** Super Retina XDR ProMotion</li>
+                </ul>
+                <span class="price">PKR 420,000</span>
+                <a href="#" class="button">View Details</a>
+            </div>
+
+            <!-- Example Product 2: Samsung Galaxy (Placeholder) -->
+            <div class="product-card">
+                <img src="https://placeimg.com/300/250/tech/grayscale?v=2" alt="Samsung Galaxy S27 Ultra">
+                <h3>Samsung Galaxy S27 Ultra</h3>
+                <p>Unleash creativity and productivity with its revolutionary camera system and powerful S Pen integration.</p>
+                <ul>
+                    <li>**RAM:** 12GB / 16GB</li>
+                    <li>**ROM:** 512GB / 1TB</li>
+                    <li>**Chip:** Snapdragon 8 Gen 5 / Exynos 2500</li>
+                    <li>**Display:** Dynamic AMOLED 3X</li>
+                </ul>
+                <span class="price">PKR 385,000</span>
+                <a href="#" class="button">View Details</a>
+            </div>
+
+            <!-- Example Product 3: Xiaomi Flagship (Placeholder) -->
+            <div class="product-card">
+                <img src="https://placeimg.com/300/250/tech/grayscale?v=3" alt="Xiaomi 15 Ultra">
+                <h3>Xiaomi 15 Ultra</h3>
+                <p>Defy expectations with an industry-leading camera, lightning-fast charging, and immersive display.</p>
+                <ul>
+                    <li>**RAM:** 12GB / 16GB</li>
+                    <li>**ROM:** 512GB / 1TB</li>
+                    <li>**Chip:** Snapdragon 8 Gen 5</li>
+                    <li>**Display:** Pro-grade AMOLED</li>
+                </ul>
+                <span class="price">PKR 280,000</span>
+                <a href="#" class="button">View Details</a>
+            </div>
+
+            <!-- Example Product 4: OPPO Reno Series (Placeholder) -->
+            <div class="product-card">
+                <img src="https://placeimg.com/300/250/tech/grayscale?v=4" alt="OPPO Reno 12 Pro">
+                <h3>OPPO Reno 12 Pro</h3>
+                <p>Capture stunning portraits and enjoy ultra-fast performance with OPPO's stylish and innovative design.</p>
+                <ul>
+                    <li>**RAM:** 8GB / 12GB</li>
+                    <li>**ROM:** 256GB / 512GB</li>
+                    <li>**Chip:** Mediatek Dimensity (Latest)</li>
+                    <li>**Display:** Curved AMOLED Vision</li>
+                </ul>
+                <span class="price">PKR 155,000</span>
+                <a href="#" class="button">View Details</a>
+            </div>
+
+            <!-- Example Product 5: Vivo V Series (Placeholder) -->
+            <div class="product-card">
+                <img src="https://placeimg.com/300/250/tech/grayscale?v=5" alt="Vivo V30 Pro">
+                <h3>Vivo V30 Pro</h3>
+                <p>Experience brilliant photography and smooth multitasking with Vivo's advanced camera system and sleek aesthetics.</p>
+                <ul>
+                    <li>**RAM:** 8GB / 12GB</li>
+                    <li>**ROM:** 256GB / 512GB</li>
+                    <li>**Chip:** Mediatek Dimensity (Latest)</li>
+                    <li>**Display:** Vibrant AMOLED</li>
+                </ul>
+                <span class="price">PKR 130,000</span>
+                <a href="#" class="button">View Details</a>
+            </div>
+
+            <!-- Example Product 6: OnePlus Flagship (Placeholder) -->
+            <div class="product-card">
+                <img src="https://placeimg.com/300/250/tech/grayscale?v=6" alt="OnePlus 13">
+                <h3>OnePlus 13</h3>
+                <p>Never settle for less with blazing-fast performance, a premium display, and rapid charging technology.</p>
+                <ul>
+                    <li>**RAM:** 12GB / 16GB</li>
+                    <li>**ROM:** 256GB / 512GB</li>
+                    <li>**Chip:** Snapdragon 8 Gen 5</li>
+                    <li>**Display:** Fluid AMOLED 120Hz</li>
+                </ul>
+                <span class="price">PKR 250,000</span>
+                <a href="#" class="button">View Details</a>
+            </div>
+            <!-- Add more product cards here following the same structure -->
+        </div>
+    </div>
+
+    <div class="container" id="services">
+        <h2>Your Satisfaction, Our Priority: ABmobiles Customer Care</h2>
+        <p>At ABmobiles, we are dedicated to providing an unparalleled customer experience. AHAB, our team is committed to ensuring you receive the best support every step of the way.</p>
+        <div class="customer-service-grid">
+            <div class="service-item">
+                <h4>Personalized Expert Consultation</h4>
+                <p>Our knowledgeable staff provides tailored advice to help you choose the perfect mobile phone that fits your needs and budget. We're here to answer all your questions about features, specifications, and brands.</p>
+            </div>
+            <div class="service-item">
+                <h4>Hassle-Free Shopping Experience</h4>
+                <p>Enjoy a smooth and secure online shopping journey. From browsing to checkout, we've optimized every step for your convenience and peace of mind.</p>
+            </div>
+            <div class="service-item">
+                <h4>Reliable & Fast Delivery</h4>
+                <p>We ensure your new mobile phone is delivered safely and swiftly to your doorstep anywhere in Pakistan. Track your order with ease and get ready to unbox your device!</p>
+            </div>
+            <div class="service-item">
+                <h4>Dedicated After-Sales Support</h4>
+                <p>Our support doesn't end after your purchase. For any queries, technical assistance, or warranty claims, our friendly team is just a call or message away.</p>
+            </div>
+            <div class="service-item">
+                <h4>Authenticity Guarantee</h4>
+                <p>Rest assured, all mobile phones sold on ABmobiles.com are 100% genuine, brand-new, and come with manufacturer warranties. Your trust is our foundation.</p>
+            </div>
+            <div class="service-item">
+                <h4>Easy Returns & Exchanges</h4>
+                <p>If for any reason you're not completely satisfied, our straightforward return and exchange policy is designed to make the process simple and fair.</p>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 2.5em; font-size: 1.1em; color: var(--dark-text);">
+            We are always striving to improve and exceed your expectations. Your feedback is invaluable to us!
+        </p>
+    </div>
+
+    <div class="container" id="contact">
+        <h2>Connect With ABmobiles (AHAB)</h2>
+        <p>Ready to get your new phone or have a question? We're here to help!</p>
+        <p><strong>Phone & WhatsApp:</strong> <a href="tel:+923221072469">+923221072469</a></p>
+        <p><strong>Email:</strong> <a href="mailto:ahabsame1@gmail.com">ahabsame1@gmail.com</a></p>
+        <p><strong>Address:</strong> Multan, Pakistan</p>
+        <p>You can reach out to AHAB directly for any inquiries!</p>
+    </div>
+
+    <div class="container" id="about">
+        <h2>About ABmobiles.com</h2>
+        <p>Founded by AHAB in Multan, Pakistan, ABmobiles.com is a passionate endeavor to bring the best mobile technology closer to you. Our mission is to offer a transparent, reliable, and customer-centric platform where you can find genuine mobile phones from all top brands at competitive PKR prices. We believe in building lasting relationships with our customers by providing exceptional service and trustworthy products. Welcome to the ABmobiles family!</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 ABmobiles.com. All rights reserved.</p>
+        <p>Operated by AHAB | Multan, Pakistan</p>
+        <p><strong>Call/WhatsApp:</strong> <a href="tel:+923221072469">+923221072469</a> | <strong>Email:</strong> <a href="mailto:ahabsame1@gmail.com">ahabsame1@gmail.com</a></p>
+    </footer>
+
+    <script>
+        // --- JavaScript for Subtle Hero Title Color Change (Illustrative) ---
+        const heroTitle = document.getElementById('hero-title');
+        const dynamicColors = ['#e8f5e9', '#e0f7fa', '#fff3e0', '#fce4ec']; // Light, vibrant colors for the hero title
+        let currentColorIndex = 0;
+
+        function animateHeroTitleColor() {
+            if (heroTitle) {
+                heroTitle.style.transition = 'color 2s ease-in-out'; // Slower transition
+                heroTitle.style.color = dynamicColors[currentColorIndex];
+                currentColorIndex = (currentColorIndex + 1) % dynamicColors.length;
+            }
+        }
+
+        // You can uncomment the line below to enable this subtle, cycling color animation for the hero title.
+        // setInterval(animateHeroTitleColor, 4000); // Change color every 4 seconds
+
+        // --- JavaScript for dynamic greeting (logs to console) ---
+        function updateGreeting() {
+            const now = new Date();
+            const hour = now.getHours();
+            let greeting = 'Good evening';
+            if (hour < 12) {c
+                greeting = 'Good morning';
+            } else if (hour < 18) {
+                greeting = 'Good afternoon';
+            }
+            console.log(greeting + ', AHAB, and welcome to ABmobiles.com!')      }
+        updateGreeting(); // Call it once on page load
+    </script>
+</body>
+</html>
